@@ -1,0 +1,25 @@
+{
+  "id": "vehicles",
+  "title": "乗り物",
+  "difficulty": 3,
+  "maxChecks": 3,
+  "weights": { "ref": 0.7, "rule": 0.3 },
+  "axisHint": { "x": "遅い ↔ 速い", "y": "小さい ↔ 大きい" },
+  "intro": "乗り物を「速さ」と「大きさ」で並べてみよう。",
+  "words": [
+    { "id": "jitensha",   "label": "自転車",   "anchor": { "x": 0.18, "y": 0.20 }, "ref": { "x": 0.18, "y": 0.20 } },
+    { "id": "hikouki",    "label": "飛行機",   "anchor": { "x": 0.95, "y": 0.90 }, "ref": { "x": 0.95, "y": 0.90 } },
+    { "id": "baiku",      "label": "バイク",   "anchor": null, "ref": { "x": 0.62, "y": 0.25 } },
+    { "id": "jidousha",   "label": "自動車",   "anchor": null, "ref": { "x": 0.68, "y": 0.45 } },
+    { "id": "bus",        "label": "バス",     "anchor": null, "ref": { "x": 0.50, "y": 0.62 } },
+    { "id": "shinkansen", "label": "新幹線",   "anchor": null, "ref": { "x": 0.90, "y": 0.78 } },
+    { "id": "fune",       "label": "船",       "anchor": null, "ref": { "x": 0.20, "y": 0.85 } }
+  ],
+  "pairs": [
+    { "a": "shinkansen", "b": "hikouki",  "relation": "near" },
+    { "a": "baiku",      "b": "jidousha", "relation": "near" },
+    { "a": "jitensha",   "b": "hikouki",  "relation": "far"  },
+    { "a": "jitensha",   "b": "shinkansen", "relation": "far" },
+    { "a": "fune",       "b": "baiku",    "relation": "far"  }
+  ]
+}

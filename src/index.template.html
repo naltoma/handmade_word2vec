@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5">
+<title>ことばの地図 ― word2vec たいけん</title>
+<style>/*__STYLE__*/</style>
+</head>
+<body>
+<div class="wrap">
+  <header class="bar">
+    <h1>ことばの地図</h1>
+    <div class="controls">
+      <select id="problemSel" aria-label="問題を選ぶ"></select>
+      <div class="checks" id="checks"></div>
+    </div>
+  </header>
+
+  <div class="intro" id="intro"></div>
+
+  <div class="planewrap">
+    <svg id="plane" class="plane" viewBox="0 0 100 100" preserveAspectRatio="xMidYMid meet"></svg>
+  </div>
+
+  <div class="axisnote hidden" id="axisnote"></div>
+  <div class="acbar hidden" id="acbar"></div>
+
+  <div class="hint" id="hint"></div>
+  <div class="tray" id="tray"></div>
+
+  <div class="actions">
+    <button class="btn primary" id="checkBtn">チェック</button>
+    <button class="btn ghostbtn" id="clearBtn">置きなおす</button>
+  </div>
+
+  <div class="banner hidden" id="banner"></div>
+  <div class="panel hidden" id="eval"></div>
+  <div class="panel history" id="history"></div>
+
+  <footer class="foot">
+    <div class="ver">build: __VERSION__</div>
+  </footer>
+</div>
+
+<div class="toast" id="toast"></div>
+
+<script type="application/json" id="problems-data">/*__PROBLEMS__*/</script>
+<script>/*__APP__*/</script>
+</body>
+</html>

@@ -1,0 +1,28 @@
+{
+  "id": "emotions",
+  "title": "気持ちの地図",
+  "difficulty": 3,
+  "maxChecks": 3,
+  "weights": { "ref": 0.7, "rule": 0.3 },
+  "axisHint": { "x": "不快 ↔ 快", "y": "落ち着き ↔ 高ぶり" },
+  "intro": "気持ちを地図にしてみよう。似た気持ちは近くに、反対の気持ちは遠くに。",
+  "words": [
+    { "id": "ureshii",  "label": "うれしい",   "anchor": { "x": 0.85, "y": 0.62 }, "ref": { "x": 0.85, "y": 0.62 } },
+    { "id": "kanashii", "label": "かなしい",   "anchor": { "x": 0.15, "y": 0.45 }, "ref": { "x": 0.15, "y": 0.45 } },
+    { "id": "wakuwaku", "label": "わくわく",   "anchor": null, "ref": { "x": 0.68, "y": 0.88 } },
+    { "id": "anshin",   "label": "あんしん",   "anchor": null, "ref": { "x": 0.80, "y": 0.20 } },
+    { "id": "relax",    "label": "リラックス", "anchor": null, "ref": { "x": 0.92, "y": 0.30 } },
+    { "id": "okoru",    "label": "おこる",     "anchor": null, "ref": { "x": 0.18, "y": 0.88 } },
+    { "id": "kowai",    "label": "こわい",     "anchor": null, "ref": { "x": 0.32, "y": 0.80 } },
+    { "id": "taikutsu", "label": "たいくつ",   "anchor": null, "ref": { "x": 0.20, "y": 0.18 } }
+  ],
+  "pairs": [
+    { "a": "wakuwaku", "b": "ureshii",  "relation": "near" },
+    { "a": "anshin",   "b": "relax",    "relation": "near" },
+    { "a": "okoru",    "b": "kowai",    "relation": "near" },
+    { "a": "kanashii", "b": "taikutsu", "relation": "near" },
+    { "a": "ureshii",  "b": "kanashii", "relation": "far"  },
+    { "a": "wakuwaku", "b": "taikutsu", "relation": "far"  },
+    { "a": "relax",    "b": "okoru",    "relation": "far"  }
+  ]
+}

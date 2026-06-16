@@ -1,0 +1,24 @@
+{
+  "id": "animals",
+  "title": "動物",
+  "difficulty": 2,
+  "maxChecks": 3,
+  "weights": { "ref": 0.7, "rule": 0.3 },
+  "axisHint": { "x": "ペット ↔ 野生", "y": "小さい ↔ 大きい" },
+  "intro": "「ペット↔野生」「小さい↔大きい」を意識して並べてみよう。",
+  "words": [
+    { "id": "inu",     "label": "犬",       "anchor": { "x": 0.22, "y": 0.40 }, "ref": { "x": 0.22, "y": 0.40 } },
+    { "id": "neko",    "label": "猫",       "anchor": { "x": 0.18, "y": 0.28 }, "ref": { "x": 0.18, "y": 0.28 } },
+    { "id": "usagi",   "label": "ウサギ",   "anchor": null, "ref": { "x": 0.30, "y": 0.18 } },
+    { "id": "lion",    "label": "ライオン", "anchor": null, "ref": { "x": 0.80, "y": 0.78 } },
+    { "id": "tora",    "label": "虎",       "anchor": null, "ref": { "x": 0.88, "y": 0.74 } },
+    { "id": "zou",     "label": "象",       "anchor": null, "ref": { "x": 0.84, "y": 0.94 } }
+  ],
+  "pairs": [
+    { "a": "inu",   "b": "neko",  "relation": "near" },
+    { "a": "lion",  "b": "tora",  "relation": "near" },
+    { "a": "lion",  "b": "zou",   "relation": "near" },
+    { "a": "neko",  "b": "zou",   "relation": "far"  },
+    { "a": "usagi", "b": "lion",  "relation": "far"  }
+  ]
+}

@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml">
+<head>
+  <meta charset="utf-8" />
+  <meta name="generator" content="pandoc" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes" />
+  <title>README</title>
+  <style>
+    /* Default styles provided by pandoc.
+    ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+    */
+    html {
+      color: #1a1a1a;
+      background-color: #fdfdfd;
+    }
+    body {
+      margin: 0 auto;
+      max-width: 36em;
+      padding-left: 50px;
+      padding-right: 50px;
+      padding-top: 50px;
+      padding-bottom: 50px;
+      hyphens: auto;
+      overflow-wrap: break-word;
+      text-rendering: optimizeLegibility;
+      font-kerning: normal;
+    }
+    @media (max-width: 600px) {
+      body {
+        font-size: 0.9em;
+        padding: 12px;
+      }
+      h1 {
+        font-size: 1.8em;
+      }
+    }
+    @media print {
+      html {
+        background-color: white;
+      }
+      body {
+        background-color: transparent;
+        color: black;
+        font-size: 12pt;
+      }
+      p, h2, h3 {
+        orphans: 3;
+        widows: 3;
+      }
+      h2, h3, h4 {
+        page-break-after: avoid;
+      }
+    }
+    p {
+      margin: 1em 0;
+    }
+    a {
+      color: #1a1a1a;
+    }
+    a:visited {
+      color: #1a1a1a;
+    }
+    img {
+      max-width: 100%;
+    }
+    svg {
+      height: auto;
+      max-width: 100%;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      margin-top: 1.4em;
+    }
+    h5, h6 {
+      font-size: 1em;
+      font-style: italic;
+    }
+    h6 {
+      font-weight: normal;
+    }
+    ol, ul {
+      padding-left: 1.7em;
+      margin-top: 1em;
+    }
+    li > ol, li > ul {
+      margin-top: 0;
+    }
+    blockquote {
+      margin: 1em 0 1em 1.7em;
+      padding-left: 1em;
+      border-left: 2px solid #e6e6e6;
+      color: #606060;
+    }
+    code {
+      white-space: pre-wrap;
+      font-family: Menlo, Monaco, Consolas, 'Lucida Console', monospace;
+      font-size: 85%;
+      margin: 0;
+      hyphens: manual;
+    }
+    pre {
+      margin: 1em 0;
+      overflow: auto;
+    }
+    pre code {
+      padding: 0;
+      overflow: visible;
+      overflow-wrap: normal;
+    }
+    .sourceCode {
+     background-color: transparent;
+     overflow: visible;
+    }
+    hr {
+      border: none;
+      border-top: 1px solid #1a1a1a;
+      height: 1px;
+      margin: 1em 0;
+    }
+    table {
+      margin: 1em 0;
+      border-collapse: collapse;
+      width: 100%;
+      overflow-x: auto;
+      display: block;
+      font-variant-numeric: lining-nums tabular-nums;
+    }
+    table caption {
+      margin-bottom: 0.75em;
+    }
+    tbody {
+      margin-top: 0.5em;
+      border-top: 1px solid #1a1a1a;
+      border-bottom: 1px solid #1a1a1a;
+    }
+    th {
+      border-top: 1px solid #1a1a1a;
+      padding: 0.25em 0.5em 0.25em 0.5em;
+    }
+    td {
+      padding: 0.125em 0.5em 0.25em 0.5em;
+    }
+    header {
+      margin-bottom: 4em;
+      text-align: center;
+    }
+    #TOC li {
+      list-style: none;
+    }
+    #TOC ul {
+      padding-left: 1.3em;
+    }
+    #TOC > ul {
+      padding-left: 0;
+    }
+    #TOC a:not(:hover) {
+      text-decoration: none;
+    }
+    span.smallcaps{font-variant: small-caps;}
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
+    div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
+    /* The extra [class] is a hack that increases specificity enough to
+       override a similar rule in reveal.js */
+    ul.task-list[class]{list-style: none;}
+    ul.task-list li input[type="checkbox"] {
+      font-size: inherit;
+      width: 0.8em;
+      margin: 0 0.8em 0.2em -1.6em;
+      vertical-align: middle;
+    }
+  </style>
+  <script defer=""
+  src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js"
+  type="text/javascript"></script>
+</head>
+<body>
+<h1 data-number="1" id="ことばの地図-word2vec-体験アプリ"><span
+class="header-section-number">1</span> ことばの地図 ―― word2vec
+体験アプリ</h1>
+<p>単語を平面（2次元の地図）に置いて、「似たことばは近く、関係が同じペアは同じ向き」に並べてみる体験アプリです。
+コンピュータが言葉を「数（ベクトル）」として扱う
+<strong>word2vec</strong> の考え方を、手を動かして体感できます。</p>
+<p>👉 <strong><a
+href="./word2vec.html">アプリをはじめる</a></strong>　　（演習が終わったら、このページに戻って下の解説を読んでみてください）</p>
+<hr />
+<h2 data-number="1.1" id="このアプリでやること"><span
+class="header-section-number">1.1</span> このアプリでやること</h2>
+<ol type="1">
+<li>画面の平面に、単語のチップを置いていきます。</li>
+<li>「似ていることばは近くに」「ちがうことばは遠くに」置くのがコツ。</li>
+<li>全部置いたら <strong>チェック</strong>
+すると、点数（スコア）が出ます。</li>
+<li>「答え合わせ」で、お手本とどれくらい近いか見られます。</li>
+</ol>
+<p>最初からいくつかの単語は
+<strong>動かせない状態で置いてあります</strong>。これは「地図の向きの目印（ヒント）」です。</p>
+<hr />
+<h2 data-number="1.2" id="点数スコアはどう決まるの"><span
+class="header-section-number">1.2</span>
+点数（スコア）はどう決まるの？</h2>
+<p>総合点は、2つのスコアを混ぜて計算しています。</p>
+<p><span class="math display">\[
+\text{総合点} = 0.7 \times \text{score1} + 0.3 \times \text{score2}
+\]</span></p>
+<ul>
+<li><strong>score1</strong>：お手本の地図と、どれだけ「同じ形」に置けたか</li>
+<li><strong>score2</strong>：「近いはず・遠いはず」のルールを、どれだけ守れたか</li>
+</ul>
+<p>順番に見ていきましょう。</p>
+<hr />
+<h2 data-number="1.3" id="score1お手本と同じ形になっているか"><span
+class="header-section-number">1.3</span>
+score1：お手本と「同じ形」になっているか</h2>
+<h3 data-number="1.3.1" id="まず大事な考え方"><span
+class="header-section-number">1.3.1</span> まず大事な考え方</h3>
+<p>word2vec
+の世界では、<strong>地図の「向き」や「大きさ」そのものには意味がありません</strong>。
+大事なのは
+<strong>ことばどうしの位置関係</strong>（どれが近くて、どれが遠くて、どっち向きか）です。</p>
+<p>たとえば下の2つの地図は、回したり大きさを変えただけで「形」は同じです。
+だから <strong>どちらも正解</strong> とみなしたい。</p>
+<pre><code>   地図A              地図B（Aを回しただけ）
+   ねこ                        いぬ
+    ・                          ・
+        ・いぬ            ねこ・</code></pre>
+<p>そこで score1
+では、<strong>回したり・裏返したり・拡大縮小したり・平行移動しても
+OK</strong> という前提で、
+お手本にいちばんピッタリ重なるように合わせてから、ズレを測ります。
+この「いちばんよく重ねる」やり方を、数学では
+<strong>プロクラステス解析（Procrustes analysis）</strong>
+と呼びます。</p>
+<h3 data-number="1.3.2" id="計算の手順4ステップ"><span
+class="header-section-number">1.3.2</span> 計算の手順（4ステップ）</h3>
+<p>あなたの配置を <span class="math inline">\(U\)</span>、お手本を <span
+class="math inline">\(R\)</span> とします（どちらも各単語の <span
+class="math inline">\((x, y)\)</span> 座標の集まり）。</p>
+<p><strong>① 真ん中をそろえる（平行移動をなくす）</strong></p>
+<p>それぞれの「重心（平均の位置）」を原点に移動します。</p>
+<p><span class="math display">\[
+u_i&#39; = u_i - \bar{u}, \qquad r_i&#39; = r_i - \bar{r}
+\]</span></p>
+<p>ここで <span class="math inline">\(\bar{u}\)</span>
+は全部の点の平均の位置です。</p>
+<p><strong>② 大きさをそろえる（スケールをなくす）</strong></p>
+<p>全体の広がり（大きさ）を1にそろえます。</p>
+<p><span class="math display">\[
+\hat{u}_i = \frac{u_i&#39;}{\sqrt{\sum_i \|u_i&#39;\|^2}}
+\]</span></p>
+<p>お手本 <span class="math inline">\(R\)</span>
+も同じようにそろえます。</p>
+<p><strong>③ いちばん重なるように回す（回転・反転）</strong></p>
+<p>あなたの地図を「クルッ」と回して（必要なら裏返して）、お手本にいちばん近づく角度を探します。
+2次元なら、回転は次の行列で表せます。</p>
+<p><span class="math display">\[
+\text{回転} =
+\begin{pmatrix}
+\cos\theta &amp; -\sin\theta \\
+\sin\theta &amp; \cos\theta
+\end{pmatrix}
+\]</span></p>
+<p>「いちばん近づく角度 <span
+class="math inline">\(\theta\)</span>」は計算で一発で求められます（特異値分解
+SVD という方法を使います）。</p>
+<p><strong>④ ズレ（残差）を測って点数にする</strong></p>
+<p>重ね合わせたあとに残った「ズレの大きさ」<span
+class="math inline">\(d\)</span> を測ります。</p>
+<p><span class="math display">\[
+d = \sqrt{\sum_i \|\hat{r}_i - \hat{u}_i^{\text{(重ねた後)}}\|^2}
+\]</span></p>
+<p>ズレが小さいほど高得点になるように変換します（イメージ）。</p>
+<p><span class="math display">\[
+\text{score1} = 100 \times \max\!\left(0,\; 1 -
+\frac{d}{d_{\max}}\right)
+\]</span></p>
+<p>つまり <strong>「形がそっくり =
+高得点」</strong>。向きや大きさがちがっても、形が合っていれば満点に近づきます。</p>
+<hr />
+<h2 data-number="1.4" id="score2近い遠いのルールを守れたか"><span
+class="header-section-number">1.4</span>
+score2：近い・遠いのルールを守れたか</h2>
+<p>問題ごとに「このペアは近いはず」「このペアは遠いはず」というルールが決まっています。
+score2 は、そのルールを <strong>どれだけ守れたか（達成率）</strong>
+です。</p>
+<p><span class="math display">\[
+\text{score2} = 100 \times
+\frac{\text{守れたルールの数}}{\text{ルール全体の数}}
+\]</span></p>
+<ul>
+<li>「近いはず」のペア → ちゃんと近くに置けていれば ✅</li>
+<li>「遠いはず」のペア → ちゃんと遠くに置けていれば ✅</li>
+</ul>
+<p>形（score1）は合っていても、特定のペアの距離がイマイチなときに、ここで差がつきます。</p>
+<hr />
+<h2 data-number="1.5" id="本物の-word2vec-とのちがい"><span
+class="header-section-number">1.5</span> 本物の word2vec とのちがい</h2>
+<p>このアプリは体験用に <strong>2次元（平面）</strong>
+にしていますが、本物の word2vec は単語を
+<strong>数百次元</strong>（たとえば100〜300個の数の並び）のベクトルで表します。次元が多いほど、
+「色」「大きさ」「気持ち」みたいなたくさんの意味の軸を同時に表せます。</p>
+<p>本物では、ことばの近さを測るのに
+<strong>コサイン類似度</strong>（ベクトルの「向き」の近さ）をよく使います。</p>
+<p><span class="math display">\[
+\cos(\boldsymbol{a}, \boldsymbol{b}) =
+\frac{\boldsymbol{a}\cdot\boldsymbol{b}}{\|\boldsymbol{a}\|\,\|\boldsymbol{b}\|}
+\]</span></p>
+<p>有名な例として、ベクトルどうしの足し算・引き算で意味の関係が表せることがあります。</p>
+<p><span class="math display">\[
+\text{king} - \text{man} + \text{woman} \approx \text{queen}
+\]</span></p>
+<p>（「王」から「男」を引いて「女」を足すと「女王」に近づく、というイメージ）</p>
+<p>このアプリで「同じ関係のペアは同じ向き・同じ距離になる」と感じた感覚が、
+実はこの足し算・引き算の世界につながっています。</p>
+<hr />
+<h2 data-number="1.6" id="もっと知りたい人へキーワード"><span
+class="header-section-number">1.6</span>
+もっと知りたい人へ（キーワード）</h2>
+<ul>
+<li>ベクトル / 内積 / コサイン類似度</li>
+<li>次元（2次元 → 数百次元）</li>
+<li>プロクラステス解析、特異値分解（SVD）</li>
+<li>word2vec / 単語埋め込み（word embedding）</li>
+</ul>
+<hr />
+<p><em>この教材はオープンキャンパス体験用に作成されています。</em></p>
+<ul>
+<li>琉球大学工学部工学科知能情報コース</li>
+<li>2026年度オープンキャンパス</li>
+<li><a href="https://ie.u-ryukyu.ac.jp/~tnal/">説明担当:
+當間愛晃</a></li>
+<li>ライセンス: <a
+href="https://creativecommons.org/licenses/by/4.0/deed.ja">CC BY
+4.0</a></li>
+</ul>
+</body>
+</html>

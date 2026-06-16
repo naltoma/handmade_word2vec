@@ -1,0 +1,22 @@
+{
+  "id": "colors",
+  "title": "色の仲間",
+  "difficulty": 1,
+  "maxChecks": 3,
+  "weights": { "ref": 0.7, "rule": 0.3 },
+  "axisHint": { "x": "青系 ↔ 赤系", "y": "濃い(暗い) ↔ 淡い(明るい)" },
+  "intro": "赤系・青系の仲間を近くに、紫はその中間に置いてみよう。",
+  "words": [
+    { "id": "ao",   "label": "青",     "color": "#1976d2", "anchor": { "x": 0.20, "y": 0.52 }, "ref": { "x": 0.20, "y": 0.52 } },
+    { "id": "aka",  "label": "赤",     "color": "#e53935", "anchor": { "x": 0.82, "y": 0.50 }, "ref": { "x": 0.82, "y": 0.50 } },
+    { "id": "mizu",     "label": "水色",   "color": "#4fc3f7", "anchor": null, "ref": { "x": 0.32, "y": 0.72 } },
+    { "id": "murasaki", "label": "紫",     "color": "#8e24aa", "anchor": null, "ref": { "x": 0.50, "y": 0.50 } },
+    { "id": "pink",     "label": "ピンク", "color": "#ff79a8", "anchor": null, "ref": { "x": 0.64, "y": 0.70 } }
+  ],
+  "pairs": [
+    { "a": "ao",   "b": "mizu", "relation": "near" },
+    { "a": "aka",  "b": "pink", "relation": "near" },
+    { "a": "ao",   "b": "aka",  "relation": "far"  },
+    { "a": "mizu", "b": "aka",  "relation": "far"  }
+  ]
+}
